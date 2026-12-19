@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in - MT Booking</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="signin">
+<main class="wrap panel" id="box">
+  <h2 class="title">Sign in or sign up</h2>
+  <div class="tabs">
+    <button type="button" id="tIn" class="tab on">Sign in</button>
+    <button type="button" id="tUp" class="tab">Sign up</button>
+  </div>
+  <form id="f">
+    <label>Name <input id="aName" required></label>
+    <label>Surname <input id="aSurname" required></label>
+    <label>Mobile number <input id="aMobile" type="tel" required placeholder="e.g. 0821234567"></label>
+    <p id="msg" class="msg"></p>
+    <button id="go" class="btn-gold" type="submit">Sign in</button>
+  </form>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

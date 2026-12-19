@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment - MT Booking</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+<main class="wrap panel" id="box">
+  <h2 class="title">Payment</h2>
+  <p class="total">Total: <span id="tot"></span></p>
+  <form id="pf">
+    <label class="radio"><input type="radio" name="pay" value="card" checked> Pay by card</label>
+    <label class="radio"><input type="radio" name="pay" value="hotel"> Pay at the hotel on arrival</label>
+    <div id="cf">
+      <label>Card number <input id="cNum" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456"></label>
+      <div class="row">
+        <label>Expiry <input id="cExp" maxlength="5" placeholder="MM/YY"></label>
+        <label>CVV <input id="cCvv" inputmode="numeric" maxlength="4" placeholder="123"></label>
+      </div>
+    </div>
+    <p id="msg" class="msg"></p>
+    <button class="btn-gold" type="submit">Confirm booking</button>
+  </form>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

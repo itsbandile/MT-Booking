@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotels - MT Booking</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="hotels">
+<main class="wrap">
+  <h2 class="title">Available hotels</h2>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search by hotel or location">
+    <select id="stars">
+      <option value="0">All star ratings</option>
+      <option value="5">5 stars</option>
+      <option value="4">4 stars</option>
+      <option value="3">3 stars</option>
+    </select>
+  </div>
+  <div id="grid" class="grid"></div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
