@@ -58,7 +58,7 @@ This is a front-end demo. Accounts, carts and bookings are stored in each visito
 
 ## Roadmap
 
-- [ ] My bookings page
+- [x] My bookings page
 - [ ] Room types, services and attractions sections
 - [ ] Booking confirmation by email or SMS
 - [ ] Backend for real accounts and secure payments
