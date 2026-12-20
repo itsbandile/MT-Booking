@@ -71,3 +71,8 @@ label input{display:block;width:100%;margin-top:6px;padding:11px;border:1px soli
 .about-text p{margin-bottom:12px}
 .steps{margin:10px 0 20px 22px}
 .steps li{padding:5px 0}
+html{scroll-padding-top:80px}
+#services{min-height:0;padding-top:70px}
+.svcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.tile{position:relative;height:240px;background:#5a5650 center/cover}
+.tile span{position:absolute;left:14px;bottom:14px;background:var(--gold);color:var(--dark);padding:8px 14px;font-weight:700;text-transform:uppercase;font-size:.9rem}
