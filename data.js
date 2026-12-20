@@ -22,3 +22,10 @@ const HOTELS = [
     about:"Simple, clean rooms for short stays in the city centre.",
     includes:["Wi-Fi","TV","Secure parking","24-hour reception"] }
 ];
+/* ===== CONTACT DETAILS: replace the PASTE text (lines you leave as PASTE stay hidden) ===== */
+const CONTACT = {
+  phone:   "064 111 1111",
+  email:   "mtbooking@gmail.com",
+  address: "Durban, KwaZulu-Natal, South Africa",
+  hours:   "24 Hours/ 7 Days"
+};
