@@ -24,6 +24,8 @@ function header(){
       <nav>
         <a href="index.html">Home</a>
         <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                ${user ? `<a href="bookings.html">My bookings</a>` : ""}
         <a href="cart.html">Cart (${cart.length})</a>
         ${user ? `<span class="welcome" id="who"></span><a href="#" id="out">Sign out</a>`
                : `<a class="btn-line" href="signin.html">Sign in</a>`}
@@ -193,7 +195,31 @@ function pCheckout(){
       <p><a class="btn-gold" href="hotels.html">Book another stay</a></p>`;
   };
 }
-
+/* ===== MY BOOKINGS ===== */
+function pBookings(){
+  if (!user){ location.replace(loginLink("bookings.html")); return; }
+  const mine = store.get("indoni_bookings", []).filter(b => b.mobile === user.mobile).reverse();
+  $("list").innerHTML = mine.length ? mine.map(b => `
+    <article class="booking">
+      <div class="bhead">
+        <strong>Ref: ${b.ref}</strong>
+        <span class="dim">${new Date(b.date).toLocaleDateString("en-ZA")}</span>
+      </div>
+      ${b.items.map(i => `<p><strong>${i.hotel}</strong><br>${i.checkIn} to ${i.checkOut} (${i.nights} night${i.nights > 1 ? "s" : ""}), ${i.rooms} room${i.rooms > 1 ? "s" : ""}, ${i.guests} guest${i.guests > 1 ? "s" : ""}</p>`).join("")}
+      <p class="total">${money(b.total)} <small>${b.method === "card" ? "Paid by card" : "Pay at the hotel"}</small></p>
+    </article>`).join("") : `<p>You have no bookings yet. <a href="hotels.html">Browse hotels</a></p>`;
+}/* ===== ABOUT ===== */
+function pAbout(){
+  const rows = [
+    ["Phone", CONTACT.phone, v => "tel:" + v.replace(/\s/g, "")],
+    ["Email", CONTACT.email, v => "mailto:" + v],
+    ["Address", CONTACT.address],
+    ["Hours", CONTACT.hours]
+  ];
+  $("contact").innerHTML = rows.filter(r => r[1] && !/^PASTE/i.test(r[1]))
+    .map(([label, v, link]) => `<p><strong>${label}:</strong> ${link ? `<a href="${link(v)}">${v}</a>` : v}</p>`)
+    .join("") || `<p>Contact details coming soon.</p>`;
+}
 /* ===== START ===== */
 header();
-({ home: pHome, hotels: pHotels, hotel: pHotel, signin: pSignin, cart: pCart, checkout: pCheckout })[document.body.dataset.page]?.();
+({ home: pHome, hotels: pHotels, hotel: pHotel, signin: pSignin, cart: pCart, checkout: checkout: pCheckout, bookings: pBookings, about: pAbout })[document.body.dataset.page]?.();
