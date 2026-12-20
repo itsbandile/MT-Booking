@@ -31,7 +31,7 @@ const CONTACT = {
 };
 /* ===== SERVICES: paste a picture link for each one ===== */
 const SERVICES = [
-  { name:"Food service",  img:"https://img.freepik.com/premium-photo/buffet-table-full-food-luxury-hotel_987686-14650.jpg?w=2000"},
+  { name:"Food service",  img:"https://img.freepik.com/premium-photo/buffet-table-full-food-luxury-hotel_987686-14650.jpg?w=2000" },
   { name:"Housekeeping",  img:"https://th.bing.com/th/id/OIP.mXxxfZtTbbt4n6_xUQyOdAHaDt?w=315&h=175&c=7&r=0&o=7&pid=1.7&rm=3" },
   { name:"Security",      img:"https://th.bing.com/th/id/OIP.2bvY4U9bgnW2kcw1C-NllgHaFj?w=230&h=180&c=7&r=0&o=7&pid=1.7&rm=3" }
 ];
