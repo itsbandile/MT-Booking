@@ -1,6 +1,6 @@
 # MT Booking
 
-![MT Booking](screenshot.png)
+![MT Booking](screenshot.jpg)
 
 A simple hotel booking website built with plain HTML, CSS and JavaScript. Browse hotels, reserve a stay, add it to a cart and check out by card or by paying at the hotel on arrival.
 
