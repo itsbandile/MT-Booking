@@ -29,3 +29,10 @@ const CONTACT = {
   address: "Durban, KwaZulu-Natal, South Africa",
   hours:   "24 Hours/ 7 Days"
 };
+/* ===== SERVICES: paste a picture link for each one ===== */
+const SERVICES = [
+  { name:"Food service",  img:"PASTE FOOD SERVICE PICTURE LINK HERE" },
+  { name:"Refreshment",   img:"PASTE REFRESHMENT PICTURE LINK HERE" },
+  { name:"Housekeeping",  img:"PASTE HOUSEKEEPING PICTURE LINK HERE" },
+  { name:"Security",      img:"PASTE SECURITY PICTURE LINK HERE" }
+];
