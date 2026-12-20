@@ -31,8 +31,8 @@ const CONTACT = {
 };
 /* ===== SERVICES: paste a picture link for each one ===== */
 const SERVICES = [
-  { name:"Food service",  img:"PASTE FOOD SERVICE PICTURE LINK HERE" },
-  { name:"Refreshment",   img:"PASTE REFRESHMENT PICTURE LINK HERE" },
-  { name:"Housekeeping",  img:"PASTE HOUSEKEEPING PICTURE LINK HERE" },
-  { name:"Security",      img:"PASTE SECURITY PICTURE LINK HERE" }
+  { name:"Food service",  img:"https://www.bing.com/th/id/OIP.4oZstKN4LhAuvVvsRgqZ0gHaE8?w=234&h=152&c=8&rs=1&qlt=90&r=0&o=6&pid=ImgAns&rm=2" },
+  { name:"Refreshment",   img:"https://th.bing.com/th/id/OIP.KvkprzgUQPvStiV7gQXinwHaE-?w=260&h=180&c=7&r=0&o=7&pid=1.7&rm=3" },
+  { name:"Housekeeping",  img:"https://th.bing.com/th/id/OIP.mXxxfZtTbbt4n6_xUQyOdAHaDt?w=315&h=175&c=7&r=0&o=7&pid=1.7&rm=3" },
+  { name:"Security",      img:"https://th.bing.com/th/id/OIP.2bvY4U9bgnW2kcw1C-NllgHaFj?w=230&h=180&c=7&r=0&o=7&pid=1.7&rm=3" }
 ];
