@@ -64,3 +64,10 @@ label input{display:block;width:100%;margin-top:6px;padding:11px;border:1px soli
 .foot{background:var(--dark);color:var(--light);text-align:center;padding:28px}
 
 @media (max-width:700px){.detail,.row{grid-template-columns:1fr}.top{padding:12px 14px}.brand{font-size:1.2rem}}
+.booking{border:1px solid #ddd;border-left:6px solid var(--gold);padding:18px 20px;margin-bottom:20px}
+.bhead{display:flex;justify-content:space-between;margin-bottom:10px}
+.about-text{max-width:760px}
+.about-text h3{margin:28px 0 8px;font-size:1.3rem}
+.about-text p{margin-bottom:12px}
+.steps{margin:10px 0 20px 22px}
+.steps li{padding:5px 0}
